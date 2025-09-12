@@ -140,13 +140,14 @@
         }
         .story-image {
             width: 100%;
-            height: auto;           /* 고정 높이 제거 */
-            max-width: 100%;
+            height: auto;
+            max-height: 450px;
             border-radius: 16px;
             object-fit: contain;
-            background: #f8f9fa;
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
             border: 3px solid rgba(255, 255, 255, 0.8);
             box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+        }
         }
         .control-btn {
             transition: all 0.2s ease;
@@ -602,7 +603,7 @@
             }
             
             try {
-                const imagePrompt = `children's book illustration, ${prompt}, ${stylePrompts[selectedStyle]}, colorful, safe for kids, storybook art, high quality`;
+                const imagePrompt = `high quality professional children's book illustration, ${prompt}, ${stylePrompts[selectedStyle]}, detailed artwork, vibrant colors, masterpiece, clean lines, perfect composition`;
                 
                 const response = await fetch('https://api-inference.huggingface.co/models/stabilityai/stable-diffusion-xl-base-1.0', {
                     method: 'POST',
@@ -613,12 +614,13 @@
                     body: JSON.stringify({
                         inputs: imagePrompt,
                         parameters: {
-                            width: 512,
-                            height: 512,
-                            num_inference_steps: 20
+                            width: 1024,
+                            height: 576,
+                            num_inference_steps: 50,
+                            guidance_scale: 7.5,
+                            negative_prompt: "blurry, low quality, pixelated, distorted, deformed"
                         }
                     })
-                });
 
                 if (response.ok) {
                     const imageBlob = await response.blob();
@@ -1129,5 +1131,6 @@
     </script>
 </body>
 </html>
+
 
 
