@@ -140,10 +140,11 @@
         }
         .story-image {
             width: 100%;
-            height: 280px;              /* 200px → 280px로 증가 */
+            height: auto;           /* 고정 높이 제거 */
+            max-width: 100%;
             border-radius: 16px;
-            object-fit: contain;        /* cover → contain으로 변경 */
-            background: #f8f9fa;        /* 빈 공간 배경색 추가 */
+            object-fit: contain;
+            background: #f8f9fa;
             border: 3px solid rgba(255, 255, 255, 0.8);
             box-shadow: 0 6px 20px rgba(0,0,0,0.15);
         }
@@ -1128,4 +1129,5 @@
     </script>
 </body>
 </html>
+
 
