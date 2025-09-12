@@ -1,2 +1,33 @@
-# my-special-storybook-creator
-Turn your child into the hero of their own AI-created picture book.
+# 🎨 나만의 그림동화책 생성기
+### My Special Storybook Creator
+
+AI가 만들어주는 우리 아이만을 위한 특별한 그림동화책! ✨
+
+## 🌟 주요 기능
+- 🤖 **개인화된 AI 스토리 생성** - 아이의 이름, 나이, 취향을 반영한 맞춤 동화
+- 🎨 **실시간 AI 그림 생성** - 스토리에 맞는 아름다운 일러스트 자동 생성
+- 🔊 **한국어/영어 오디오북** - 자연스러운 음성으로 읽어주는 기능
+- 🖼️ **4가지 그림 스타일** - 수채화, 크레용, 3D 카툰, 일러스트북 스타일
+
+## 🚀 사용 방법
+1. **API 키 발급**: [Google AI Studio](https://aistudio.google.com/app/apikey)에서 무료 API 키 받기
+2. **아이 정보 입력**: 이름, 나이, 좋아하는 것, 모험, 친구 정보 입력
+3. **그림 스타일 선택**: 원하는 일러스트 스타일 선택
+4. **동화책 생성**: AI가 3페이지 분량의 개인화된 그림동화책 완성!
+
+## 🔗 바로 사용해보기
+👉 **[여기서 체험하세요!](https://yourusername.github.io/my-special-storybook-creator)**
+
+## 🛡️ 보안 안내
+- API 키는 브라우저에 저장되지 않습니다
+- 모든 데이터는 안전하게 처리됩니다
+- 개인정보는 수집하지 않습니다
+
+## 💡 특징
+- 📱 **PWA 지원** - 앱처럼 설치 가능
+- 🎵 **자연스러운 한국어 TTS** - 아이들이 좋아하는 밝은 목소리
+- ⚡ **빠른 속도** - 병렬 처리로 즉시 동화책 표시
+- 🎯 **사용자 친화적** - 직관적이고 쉬운 인터페이스
+
+---
+*Made with ❤️ for children and their families*
